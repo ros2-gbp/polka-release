@@ -6,7 +6,7 @@ The `polka` package was released.
 
 Version of package(s) in repository `polka`:
 
-- upstream repository: https://github.com/Pana1v/polka.git
+- upstream repository: https://github.com/polka-ros/polka.git
 - release repository: unknown
 - rosdistro version: `null`
 - old version: `:{auto}-0`
@@ -29,7 +29,7 @@ The `polka` package was released.
 
 Version of package(s) in repository `polka`:
 
-- upstream repository: https://github.com/Pana1v/polka.git
+- upstream repository: https://github.com/polka-ros/polka.git
 - release repository: unknown
 - rosdistro version: `null`
 - old version: `:{auto}-0`
@@ -52,7 +52,7 @@ The `polka` package was released.
 
 Version of package(s) in repository `polka`:
 
-- upstream repository: https://github.com/Pana1v/polka.git
+- upstream repository: https://github.com/polka-ros/polka.git
 - release repository: unknown
 - rosdistro version: `null`
 - old version: `:{auto}-0`
@@ -75,7 +75,7 @@ The `polka` package was released.
 
 Version of package(s) in repository `polka`:
 
-- upstream repository: https://github.com/Pana1v/polka.git
+- upstream repository: https://github.com/polka-ros/polka.git
 - release repository: unknown
 - rosdistro version: `null`
 - old version: `:{auto}-0`
@@ -98,7 +98,7 @@ The `polka` package was released.
 
 Version of package(s) in repository `polka`:
 
-- upstream repository: https://github.com/Pana1v/polka.git
+- upstream repository: https://github.com/polka-ros/polka.git
 - release repository: unknown
 - rosdistro version: `null`
 - old version: `:{auto}-0`
@@ -121,7 +121,7 @@ The `polka` package was released.
 
 Version of package(s) in repository `polka`:
 
-- upstream repository: https://github.com/Pana1v/polka.git
+- upstream repository: https://github.com/polka-ros/polka.git
 - release repository: https://github.com/ros2-gbp/polka-release.git
 - rosdistro version: `0.6.1-0`
 - old version: none
