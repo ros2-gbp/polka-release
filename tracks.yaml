@@ -27,7 +27,7 @@ tracks:
     release_tag: v:{version}
     ros_distro: humble
     vcs_type: git
-    vcs_uri: https://github.com/Pana1v/polka.git
+    vcs_uri: https://github.com/polka-ros/polka.git
     version: :{auto}
   iron:
     actions:
@@ -55,7 +55,7 @@ tracks:
     release_tag: v:{version}
     ros_distro: iron
     vcs_type: git
-    vcs_uri: https://github.com/Pana1v/polka.git
+    vcs_uri: https://github.com/polka-ros/polka.git
     version: :{auto}
   jazzy:
     actions:
@@ -84,7 +84,7 @@ tracks:
     release_tag: v:{version}
     ros_distro: jazzy
     vcs_type: git
-    vcs_uri: https://github.com/Pana1v/polka.git
+    vcs_uri: https://github.com/polka-ros/polka.git
     version: :{auto}
   kilted:
     actions:
@@ -113,7 +113,7 @@ tracks:
     release_tag: v:{version}
     ros_distro: kilted
     vcs_type: git
-    vcs_uri: https://github.com/Pana1v/polka.git
+    vcs_uri: https://github.com/polka-ros/polka.git
     version: :{auto}
   lyrical:
     actions:
@@ -144,7 +144,7 @@ tracks:
     release_tag: v:{version}
     ros_distro: lyrical
     vcs_type: git
-    vcs_uri: https://github.com/Pana1v/polka.git
+    vcs_uri: https://github.com/polka-ros/polka.git
     version: :{auto}
   rolling:
     actions:
@@ -175,5 +175,5 @@ tracks:
     release_tag: v:{version}
     ros_distro: rolling
     vcs_type: git
-    vcs_uri: https://github.com/Pana1v/polka.git
+    vcs_uri: https://github.com/polka-ros/polka.git
     version: :{auto}
